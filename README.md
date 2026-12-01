@@ -1,7 +1,6 @@
 # What Makes Hurley's Saloon So Popular and Why Do People Keep Coming Back?
 
 ## Project Description
-
 I started this project with two questions about my mom's restaurant, Hurley's Saloon: How are people finding us, and what makes them want to come back? Using the Google Analytics Data API, I collected information about website traffic, visitor locations, popular pages, and new versus returning website visitors. But Google Analytics can only tell me so much about our customers, considering someone visiting our website doesn't necessarily mean they're walking through the restaurant's doors. So I also collected Google reviews to get a better idea of what people actually thought about Hurley's and what might make them want to return.
 
 ## Rationale
@@ -13,11 +12,9 @@ Hurley's has been around for a long time, and since I've recently started helpin
 I started by creating a project in Google Cloud and connecting to Hurley's Google Analytics account using the Google Analytics Data API, which turned out to be a little more complicated than I expected. Once I got that working, I used Python in JupyterLab with google-analytics-data and google-auth-oauthlib to request different types of website data, then used Pandas to organize everything into DataFrames and save them as CSV files. For the Google reviews, I used Google Takeout to download the available review data and organized the ratings, dates, and review text using Pandas. From there, I looked for recurring themes like staff, atmosphere, food, and location and created visualizations to help compare the results.
 
 ## Further Uses
-
 One of the nice things about this project is that it doesn't have to end once I turn it in. Now that I have the code set up, Im planning on collecting more Google Analytics data and comparing how the website traffic changes over time. I could also expand the review analysis to see whether the things people appreciate about Hurley's change over the years or bring in data from Toast to compare online activity with actual restaurant sales. Eventually, I'd like to turn everything into some sort of functional tool where we can look at the data and hopefully make some better marketing decisions instead of just guessing what's working.
 
 ## Files
-
 - **hurleys_data_collection.ipynb** -Jupyter notebook containing the code I used to connect to Google Analytics, request data, and organize the results
 - **hurleys_locations.csv** - Website visitor locations and traffic sources
 - **hurleys_pages.csv** - Website pages and their page view counts
