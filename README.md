@@ -28,9 +28,3 @@ One of the nice things about this project is that it doesn't have to end once I 
 - **hurleys_google_reviews.csv** - Google review data, including ratings, dates, and review text... using this to look for patterns in customer experiences
 - **reviews_by_rating.csv** - Number of reviews for each star rating
 - **reviews_by_month.csv** - Number of reviews by the month they were posted in New York
-
-### Running the Review Notebook
-
-With JupyterLab and Pandas 2.0 or newer installed, open JupyterLab from the project folder. Keep the `Google Business Profile` folder next to `hurleys_review_analysis.ipynb`, then open the notebook and choose **Run → Run All Cells**. The CSVs are saved in `data/csv/`. The review dates use New York time on a 12-hour clock. Reviews with just a star rating still count, and their review text is left blank.
-
-The Takeout folder and generated CSVs are ignored by Git. Clear the notebook outputs before committing it so the review preview stays local.
