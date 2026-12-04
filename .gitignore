@@ -1,0 +1,17 @@
+/Google Business Profile/
+/data/processed/*.csv
+/data/csv/*.csv
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+*credential*.json
+client_secret*.json
+*service-account*.json
+*service_account*.json
+token*.json
+*.pem
+*.key
