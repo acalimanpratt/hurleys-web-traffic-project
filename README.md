@@ -29,6 +29,12 @@ One of the nice things about this project is that it doesn't have to end once I 
 - **reviews_by_rating.csv** - Number of reviews for each star rating
 - **reviews_by_month.csv** - Number of reviews by the month they were last updated in New York
 
+### Google Analytics Exports
+
+The six Google Analytics CSVs in `data/analytics/` cover the available reporting history from August 25, 2021 through December 3, 2026. For comparisons with Google reviews, use the `Date` column in `hurleys_daily_traffic.csv`. It uses the Analytics property's New York time zone and has a row for every day in 2025. Google Analytics returned no daily row for May 28, 2024.
+
+`hurleys_locations.csv` and `hurleys_analytics.csv` contain the same refreshed locations and traffic sources report. The second file keeps the row index used by my earlier export.
+
 ### Running the Review Notebook
 
 With JupyterLab and Pandas 2.0 or newer installed, open JupyterLab from the project folder. Keep the `Google Business Profile` folder next to `hurleys_review_analysis.ipynb`, then open the notebook and choose **Run → Run All Cells**. The CSVs are saved in `data/csv/`. The review dates use New York time on a 12-hour clock. Reviews with just a star rating still count, and their review text is left blank.
