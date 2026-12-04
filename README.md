@@ -27,7 +27,7 @@ One of the nice things about this project is that it doesn't have to end once I 
 - **hurleys_review_analysis.ipynb** - Jupyter notebook that reads the customer reviews from my Google Business Profile Takeout export
 - **hurleys_google_reviews.csv** - Google review data, including ratings, dates, and review text... using this to look for patterns in customer experiences
 - **reviews_by_rating.csv** - Number of reviews for each star rating
-- **reviews_by_month.csv** - Number of reviews by the month they were posted in New York
+- **reviews_by_month.csv** - Number of reviews by the month they were last updated in New York
 
 ### Running the Review Notebook
 
